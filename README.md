@@ -2,10 +2,7 @@
 
 **Author:** Naresh Naik Bukke  
 **Stack:** dbt Core · DuckDB · SQL  
-**Domain:** Fashion Rental E-Commerce (Rent the Runway style)
-
 ---
-
 ## What This Project Does
 
 This project simulates the analytics engineering layer for a fashion rental subscription platform. It transforms raw operational data (customers, orders, inventory, subscription events) into clean, well-documented data models that power business dashboards and KPI reporting.
